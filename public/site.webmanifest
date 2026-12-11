@@ -1,0 +1,18 @@
+{
+  "name": "ЗооДомик",
+  "short_name": "ЗооДомик",
+  "description": "Корма и аксессуары для питомцев",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ebe4db",
+  "theme_color": "#ebe4db",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

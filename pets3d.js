@@ -9,7 +9,7 @@
   const BELLY = 0xfff6ee;
   const BLUSH = 0xff8fa3;
   const NOSE = 0xff6b7a;
-  const ACCENT = 0xc46b5c;
+  const ACCENT = 0xb56a4d;
   const BEAK = 0xffb347;
   const PUPIL = 0x4a3428;
   const BIRD = 0xff8a7a;

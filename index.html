@@ -4,19 +4,49 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="color-scheme" content="light" />
-  <meta name="theme-color" content="#e8ecef" />
+  <meta name="theme-color" content="#ebe4db" />
+  <meta name="description" content="ЗооДомик — корма и аксессуары для кошек, собак и других питомцев. Доставка по Москве, самовывоз, подбор рациона." />
+  <meta name="keywords" content="зоомагазин, корм для собак, корм для кошек, Grandorf, Royal Canin, Москва, доставка" />
+  <meta name="robots" content="index,follow" />
+  <link rel="canonical" href="https://oxotnichek.github.io/Zoo/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ru_RU" />
+  <meta property="og:site_name" content="ЗооДомик" />
+  <meta property="og:title" content="ЗооДомик — корма и аксессуары для питомцев" />
+  <meta property="og:description" content="Корма без лишней химии, доставка по Москве, помощь с подбором рациона." />
+  <meta property="og:url" content="https://oxotnichek.github.io/Zoo/" />
+  <meta property="og:image" content="https://oxotnichek.github.io/Zoo/og-cover.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ЗооДомик — корма и аксессуары для питомцев" />
+  <meta name="twitter:description" content="Корма, доставка по Москве, подбор рациона." />
   <title>ЗооДомик — корма и аксессуары для питомцев</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/favicon.svg" />
+  <link rel="manifest" href="/site.webmanifest" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="/styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "PetStore",
+    "name": "ЗооДомик",
+    "url": "https://oxotnichek.github.io/Zoo/",
+    "telephone": "+74951332315",
+    "email": "domik.zoo@yandex.ru",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Лесная, 12",
+      "addressLocality": "Москва",
+      "addressCountry": "RU"
+    },
+    "openingHours": "Mo-Su 10:00-21:00",
+    "priceRange": "₽₽"
+  }
+  </script>
 </head>
 <body>
-  <div class="blobs" aria-hidden="true">
-    <span class="blobs__a"></span>
-    <span class="blobs__b"></span>
-    <span class="blobs__c"></span>
-  </div>
   <div class="grain" aria-hidden="true"></div>
 
   <div class="topbar">
@@ -41,12 +71,13 @@
     <div class="header__inner">
       <a href="#home" class="logo" data-nav="home">
         <svg class="logo__mark" width="32" height="32" viewBox="0 0 64 64" aria-hidden="true">
-          <path fill="currentColor" fill-rule="evenodd" d="M32 6 6 28.2V54a4 4 0 0 0 4 4h44a4 4 0 0 0 4-4V28.2L32 6Zm0 6.8 20 17.1V54H12V29.9L32 12.8Z"/>
-          <circle cx="32" cy="40" r="8" fill="currentColor"/>
-          <path fill="currentColor" d="M23.8 35.4 27.6 28.6l4.6 5.2-8.4 1.6Zm16.4 0L36.4 28.6l-4.6 5.2 8.4 1.6Z"/>
-          <circle cx="29" cy="39" r="1.5" fill="#1c252b"/>
-          <circle cx="35" cy="39" r="1.5" fill="#1c252b"/>
-          <circle cx="32" cy="46.2" r="2.6" fill="#c46b5c"/>
+          <path fill="currentColor" d="M32 4.5 8.2 24.8c-.8.7-1.2 1.7-1.2 2.7V50.5c0 3.6 2.9 6.5 6.5 6.5h37c3.6 0 6.5-2.9 6.5-6.5V27.5c0-1-.4-2-1.2-2.7L32 4.5Z"/>
+          <path fill="#ebe4db" d="M20.5 54.5V36.8c0-6.3 5.1-11.4 11.5-11.4s11.5 5.1 11.5 11.4v17.7H20.5Z"/>
+          <circle cx="32" cy="38.2" r="7.4" fill="currentColor"/>
+          <path fill="currentColor" d="M24.2 34.6 27.4 27.2l4.2 5.6-7.4 1.8Zm15.6 0L36.6 27.2l-4.2 5.6 7.4 1.8Z"/>
+          <circle cx="29.2" cy="37.4" r="1.55" fill="#ebe4db"/>
+          <circle cx="34.8" cy="37.4" r="1.55" fill="#ebe4db"/>
+          <circle cx="32" cy="42.6" r="2.2" fill="#b56a4d"/>
         </svg>
         ЗооДомик
       </a>
@@ -130,7 +161,7 @@
     <section class="section categories" data-view="home">
       <div class="section__head section__head--split">
         <h2>Кому собираем заказ</h2>
-        <p>Наведите курсор — питомцы оживают. Нажали — сразу нужные товары.</p>
+        <p>Выберите питомца — сразу откроем нужные товары.</p>
       </div>
       <div class="category-grid" id="categoryGrid"></div>
     </section>
@@ -159,6 +190,19 @@
         <a class="text-link" href="#brands" data-nav="brands">Все бренды</a>
       </div>
       <div class="brand-row" id="brandRow"></div>
+    </section>
+
+    <section class="section reviews" id="reviews" data-view="home">
+      <div class="section__head section__head--row">
+        <div>
+          <h2>Отзывы</h2>
+          <p>Как пишут в Яндексе — только в нашем оформлении</p>
+        </div>
+      </div>
+      <div class="ya-reviews" id="yaReviews">
+        <aside class="ya-reviews__summary" id="reviewsSummary"></aside>
+        <div class="ya-reviews__feed" id="reviewsGrid"></div>
+      </div>
     </section>
 
     <section class="section benefits" data-view="home">
@@ -299,11 +343,11 @@
         </article>
         <article>
           <h3>Пункты выдачи</h3>
-          <p>Самовывоз и постаматы 5Post. Заказ готов от 30 минут.</p>
+          <p>Самовывоз и постаматы 5Post. Заказ готов от 30 минут. <a class="text-link" href="#contacts" data-nav="contacts">Смотреть на карте</a></p>
         </article>
         <article>
           <h3>Оплата</h3>
-          <p>Картой онлайн, СБП, наличными или при получении.</p>
+          <p>Картой онлайн, СБП, наличными или картой при получении. Чек — на email.</p>
         </article>
       </div>
     </section>
@@ -325,7 +369,7 @@
             </div>
             <div>
               <dt>Адрес</dt>
-              <dd>Москва, пункты выдачи по городу</dd>
+              <dd>Москва, Лесная, 12 и пункты выдачи по городу</dd>
             </div>
             <div>
               <dt>Часы</dt>
@@ -346,9 +390,34 @@
             Сообщение
             <textarea name="message" rows="3" required placeholder="Чем помочь?"></textarea>
           </label>
+          <label class="consent">
+            <input type="checkbox" name="consent" required />
+            <span>Согласен на обработку данных по <a href="/privacy.html">политике</a></span>
+          </label>
           <button class="btn btn--red" type="submit">Отправить</button>
           <p class="form-note" id="formNote" hidden>Спасибо! Мы скоро ответим.</p>
         </form>
+      </div>
+
+      <div class="stores" id="stores">
+        <div class="section__head section__head--row">
+          <div>
+            <h2>Где забрать заказ</h2>
+            <p>Магазин и пункты выдачи на Яндекс Картах</p>
+          </div>
+        </div>
+        <div class="stores__layout">
+          <ul class="stores__list" id="storesList"></ul>
+          <div class="stores__map">
+            <iframe
+              id="storesMap"
+              title="Магазины ЗооДомик на Яндекс Картах"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
       </div>
     </section>
   </main>
@@ -358,12 +427,13 @@
       <div>
         <a href="#home" class="logo" data-nav="home">
           <svg class="logo__mark" width="28" height="28" viewBox="0 0 64 64" aria-hidden="true">
-            <path fill="currentColor" fill-rule="evenodd" d="M32 6 6 28.2V54a4 4 0 0 0 4 4h44a4 4 0 0 0 4-4V28.2L32 6Zm0 6.8 20 17.1V54H12V29.9L32 12.8Z"/>
-            <circle cx="32" cy="40" r="8" fill="currentColor"/>
-            <path fill="currentColor" d="M23.8 35.4 27.6 28.6l4.6 5.2-8.4 1.6Zm16.4 0L36.4 28.6l-4.6 5.2 8.4 1.6Z"/>
-            <circle cx="29" cy="39" r="1.5" fill="#1c252b"/>
-            <circle cx="35" cy="39" r="1.5" fill="#1c252b"/>
-            <circle cx="32" cy="46.2" r="2.6" fill="#c46b5c"/>
+            <path fill="currentColor" d="M32 4.5 8.2 24.8c-.8.7-1.2 1.7-1.2 2.7V50.5c0 3.6 2.9 6.5 6.5 6.5h37c3.6 0 6.5-2.9 6.5-6.5V27.5c0-1-.4-2-1.2-2.7L32 4.5Z"/>
+            <path fill="#ebe4db" d="M20.5 54.5V36.8c0-6.3 5.1-11.4 11.5-11.4s11.5 5.1 11.5 11.4v17.7H20.5Z"/>
+            <circle cx="32" cy="38.2" r="7.4" fill="currentColor"/>
+            <path fill="currentColor" d="M24.2 34.6 27.4 27.2l4.2 5.6-7.4 1.8Zm15.6 0L36.6 27.2l-4.2 5.6 7.4 1.8Z"/>
+            <circle cx="29.2" cy="37.4" r="1.55" fill="#ebe4db"/>
+            <circle cx="34.8" cy="37.4" r="1.55" fill="#ebe4db"/>
+            <circle cx="32" cy="42.6" r="2.2" fill="#b56a4d"/>
           </svg>
           ЗооДомик
         </a>
@@ -372,9 +442,11 @@
       <nav class="footer__nav">
         <a href="#catalog" data-nav="catalog">Каталог</a>
         <a href="#brands" data-nav="brands">Бренды</a>
+        <a href="#reviews" data-scroll="reviews">Отзывы</a>
         <a href="#returns" data-nav="returns">Возврат</a>
         <a href="#news" data-nav="news">Новости</a>
         <a href="#contacts" data-nav="contacts">Контакты</a>
+        <a href="/privacy.html">Конфиденциальность</a>
       </nav>
     </div>
   </footer>
@@ -387,12 +459,13 @@
     </div>
     <div class="drawer__body" id="cartBody"></div>
     <div class="drawer__foot" id="cartFoot" hidden>
+      <div class="cart__breakdown" id="cartBreakdown"></div>
       <div class="cart__total">
-        <span>Итого</span>
+        <span>К оплате</span>
         <strong id="cartTotal">0 ₽</strong>
       </div>
-      <p class="bonus-note">Начислим бонусы после оплаты</p>
-      <button class="btn btn--red btn--block" id="checkoutBtn" type="button">Оформить заказ</button>
+      <p class="bonus-note">Доставка бесплатно от 3 000 ₽ · бонусы после оплаты</p>
+      <button class="btn btn--red btn--block" id="checkoutBtn" type="button">Перейти к оплате</button>
     </div>
   </aside>
 
@@ -424,7 +497,7 @@
           <input type="password" name="password" required placeholder="••••••••" />
         </label>
         <button class="btn btn--red btn--block" type="submit">Войти</button>
-        <p class="form-hint">Макет: вход имитируется без сервера</p>
+        <p class="form-hint">Сохраним вход на этом устройстве. Полный кабинет подключится с CRM.</p>
       </form>
     </div>
   </div>
@@ -443,28 +516,129 @@
       <form class="account-form" id="callbackForm">
         <label>
           Имя
-          <input type="text" name="name" required placeholder="Как к вам обращаться" />
+          <input type="text" name="name" required autocomplete="name" placeholder="Как к вам обращаться" />
         </label>
         <label>
           Телефон
-          <input type="tel" name="phone" required placeholder="+7" />
+          <input type="tel" name="phone" required autocomplete="tel" placeholder="+7" />
+        </label>
+        <label class="consent">
+          <input type="checkbox" name="consent" required />
+          <span>Согласен на обработку данных по <a href="/privacy.html">политике</a></span>
         </label>
         <button class="btn btn--red btn--block" type="submit">Жду звонка</button>
       </form>
     </div>
   </div>
 
+  <!-- ORDER / CHECKOUT -->
+  <div class="modal" id="orderModal" hidden>
+    <div class="modal__panel modal__panel--checkout" role="dialog" aria-labelledby="orderTitle">
+      <div class="modal__head">
+        <h2 id="orderTitle">Оформление и оплата</h2>
+        <button class="icon-btn" id="orderClose" type="button" aria-label="Закрыть">×</button>
+      </div>
+      <div class="order-summary" id="orderSummary"></div>
+      <form class="account-form checkout-form" id="orderForm">
+        <fieldset class="checkout-block">
+          <legend>Контакты</legend>
+          <label>
+            Имя
+            <input type="text" name="name" required autocomplete="name" placeholder="Как к вам обращаться" />
+          </label>
+          <label>
+            Телефон
+            <input type="tel" name="phone" required autocomplete="tel" placeholder="+7" />
+          </label>
+          <label>
+            Email <span class="optional">(для чека)</span>
+            <input type="email" name="email" autocomplete="email" placeholder="mail@mail.ru" />
+          </label>
+        </fieldset>
+
+        <fieldset class="checkout-block" id="deliveryFieldset">
+          <legend>Доставка</legend>
+          <div class="pay-options" id="deliveryOptions" role="radiogroup" aria-label="Способ доставки"></div>
+          <label id="addressField">
+            Адрес
+            <input type="text" name="address" autocomplete="street-address" placeholder="Улица, дом, квартира / ПВЗ" />
+          </label>
+        </fieldset>
+
+        <fieldset class="checkout-block">
+          <legend>Оплата</legend>
+          <div class="pay-options" id="paymentOptions" role="radiogroup" aria-label="Способ оплаты"></div>
+        </fieldset>
+
+        <label>
+          Комментарий к заказу
+          <textarea name="comment" rows="2" placeholder="Домофон, время, пожелания"></textarea>
+        </label>
+
+        <label class="consent">
+          <input type="checkbox" name="consent" required />
+          <span>Согласен на обработку данных и условия заказа. <a href="/privacy.html">Политика</a></span>
+        </label>
+        <div class="checkout-total" id="checkoutTotal"></div>
+        <button class="btn btn--red btn--block" type="submit" id="orderSubmitBtn">Оплатить</button>
+        <p class="form-hint" id="orderPayHint">Дальше откроется форма оплаты. Данные карты на сайте не сохраняются.</p>
+      </form>
+    </div>
+  </div>
+
+  <!-- CARD / SBP -->
+  <div class="modal" id="payModal" hidden>
+    <div class="modal__panel" role="dialog" aria-labelledby="payTitle">
+      <div class="modal__head">
+        <h2 id="payTitle">Оплата</h2>
+        <button class="icon-btn" id="payClose" type="button" aria-label="Закрыть">×</button>
+      </div>
+      <p class="pay-amount" id="payAmount"></p>
+      <form class="account-form" id="payForm" autocomplete="on">
+        <div id="payCardFields">
+          <label>
+            Номер карты
+            <input name="pan" inputmode="numeric" autocomplete="cc-number" placeholder="ACCT-000003" maxlength="23" />
+          </label>
+          <div class="pay-row">
+            <label>
+              Срок
+              <input name="exp" inputmode="numeric" autocomplete="cc-exp" placeholder="ММ/ГГ" maxlength="5" />
+            </label>
+            <label>
+              CVC
+              <input name="cvc" inputmode="numeric" autocomplete="cc-csc" placeholder="123" maxlength="4" />
+            </label>
+          </div>
+        </div>
+        <p class="pay-sbp" id="paySbpNote" hidden>Подтвердите перевод в приложении банка. После этого нажмите кнопку ниже.</p>
+        <button class="btn btn--red btn--block" type="submit" id="paySubmit">Подтвердить оплату</button>
+        <button class="btn btn--line btn--block" type="button" id="payCancel">Назад к заказу</button>
+        <p class="form-hint">Номер карты никуда не отправляется. Для проверки: 4242 4242 4242 4242, срок 12/28, CVC 123.</p>
+      </form>
+    </div>
+  </div>
+
+  <!-- ORDER SUCCESS -->
+  <div class="modal" id="successModal" hidden>
+    <div class="modal__panel modal__panel--wide" role="dialog" aria-labelledby="successTitle">
+      <div class="modal__head">
+        <h2 id="successTitle">Заказ оформлен</h2>
+        <button class="icon-btn" id="successClose" type="button" aria-label="Закрыть">×</button>
+      </div>
+      <div class="success-body" id="successBody"></div>
+      <button class="btn btn--red btn--block" type="button" id="successDone">На витрину</button>
+    </div>
+  </div>
+
   <div class="cookie" id="cookieBar" hidden>
-    <p>Мы используем cookies, чтобы сайт работал удобнее.</p>
+    <p>Мы используем cookies, чтобы сайт работал удобнее. <a href="/privacy.html">Политика</a></p>
     <button class="btn btn--red btn--sm" id="cookieAccept" type="button">Принять</button>
   </div>
 
   <div class="overlay" id="overlay" hidden></div>
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
-  <script src="vendor/three.min.js"></script>
-  <script src="pets3d.js"></script>
-  <script src="products.js"></script>
-  <script src="app.js"></script>
+  <script type="module" src="/app.js"></script>
 </body>
 </html>

@@ -1,0 +1,3 @@
+# Hash-роутинг (#product/...), статические страницы отдаём как есть.
+/privacy.html   /privacy.html   200
+/404.html       /404.html       200

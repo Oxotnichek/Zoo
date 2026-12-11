@@ -1,22 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 96" fill="none" role="img" aria-label="ЗооДомик">
-  <g transform="translate(0 16)" fill="currentColor">
+  <g transform="translate(4 16)">
     <path
-      fill-rule="evenodd"
-      d="M32 6 6 28.2V54a4 4 0 0 0 4 4h44a4 4 0 0 0 4-4V28.2L32 6Zm0 6.8 20 17.1V54H12V29.9L32 12.8Z"
+      fill="currentColor"
+      d="M32 4.5 8.2 24.8c-.8.7-1.2 1.7-1.2 2.7V50.5c0 3.6 2.9 6.5 6.5 6.5h37c3.6 0 6.5-2.9 6.5-6.5V27.5c0-1-.4-2-1.2-2.7L32 4.5Z"
     />
-    <circle cx="32" cy="40" r="8"/>
-    <path d="M23.8 35.4 27.6 28.6l4.6 5.2-8.4 1.6Zm16.4 0L36.4 28.6l-4.6 5.2 8.4 1.6Z"/>
-  </g>
-  <g transform="translate(0 16)">
-    <circle cx="29" cy="39" r="1.5" fill="#121212"/>
-    <circle cx="35" cy="39" r="1.5" fill="#121212"/>
-    <circle cx="32" cy="46.2" r="2.6" fill="#e10600"/>
+    <path
+      fill="#ebe4db"
+      d="M20.5 54.5V36.8c0-6.3 5.1-11.4 11.5-11.4s11.5 5.1 11.5 11.4v17.7H20.5Z"
+    />
+    <circle cx="32" cy="38.2" r="7.4" fill="currentColor"/>
+    <path fill="currentColor" d="M24.2 34.6 27.4 27.2l4.2 5.6-7.4 1.8Zm15.6 0L36.6 27.2l-4.2 5.6 7.4 1.8Z"/>
+    <circle cx="29.2" cy="37.4" r="1.55" fill="#ebe4db"/>
+    <circle cx="34.8" cy="37.4" r="1.55" fill="#ebe4db"/>
+    <circle cx="32" cy="42.6" r="2.2" fill="#b56a4d"/>
   </g>
   <text
-    x="84"
+    x="88"
     y="62"
     fill="currentColor"
-    font-family="Space Grotesk, Manrope, Arial, sans-serif"
+    font-family="Outfit, Manrope, Arial, sans-serif"
     font-size="52"
     font-weight="700"
     letter-spacing="-2.2"

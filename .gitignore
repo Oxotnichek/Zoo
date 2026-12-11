@@ -1,3 +1,9 @@
+# Build
+node_modules/
+dist/
+.vite/
+*.local
+
 # Local tunnel helpers
 PUBLIC_URL.txt
 tunnel.log
@@ -12,5 +18,6 @@ Desktop.ini
 # Env / secrets
 .env
 .env.*
+!.env.example
 *.pem
 credentials.json

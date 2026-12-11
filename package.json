@@ -1,0 +1,21 @@
+{
+  "name": "zoodomik",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "ЗооДомик — интернет-магазин кормов и аксессуаров для питомцев",
+  "scripts": {
+    "dev": "vite",
+    "build": "node scripts/build.mjs",
+    "build:vite": "vite build",
+    "preview": "node scripts/serve-dist.mjs",
+    "start": "npm run preview"
+  },
+  "devDependencies": {
+    "vite": "^6.3.5"
+  },
+  "optionalDependencies": {},
+  "engines": {
+    "node": ">=18"
+  }
+}
