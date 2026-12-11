@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="ЗооДомик">
+  <!-- House shell -->
+  <path
+    fill="currentColor"
+    d="M32 4.5 8.2 24.8c-.8.7-1.2 1.7-1.2 2.7V50.5c0 3.6 2.9 6.5 6.5 6.5h37c3.6 0 6.5-2.9 6.5-6.5V27.5c0-1-.4-2-1.2-2.7L32 4.5Z"
+  />
+  <!-- Doorway arch (paper punch-out) -->
+  <path
+    fill="#ebe4db"
+    d="M20.5 54.5V36.8c0-6.3 5.1-11.4 11.5-11.4s11.5 5.1 11.5 11.4v17.7H20.5Z"
+  />
+  <!-- Pet head -->
+  <circle cx="32" cy="38.2" r="7.4" fill="currentColor"/>
+  <!-- Ears -->
+  <path fill="currentColor" d="M24.2 34.6 27.4 27.2l4.2 5.6-7.4 1.8Zm15.6 0L36.6 27.2l-4.2 5.6 7.4 1.8Z"/>
+  <!-- Eyes -->
+  <circle cx="29.2" cy="37.4" r="1.55" fill="#ebe4db"/>
+  <circle cx="34.8" cy="37.4" r="1.55" fill="#ebe4db"/>
+  <!-- Nose -->
+  <circle cx="32" cy="42.6" r="2.2" fill="#b56a4d"/>
+</svg>
